@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Rohrreinigung Wetzlar & Hessen | 24h Notdienst | Kanalmaus24</title>
+   
+    <link rel="icon" type="image/png" href="images/kanalmaus24-logo-fachbetrieb-abflusstechnik.png">
+    <link rel="apple-touch-icon" href="images/kanalmaus24-logo-fachbetrieb-abflusstechnik.png">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta name="description" content="Kanalmaus24: Ihr Experte für Rohrreinigung, Kanalsanierung & TV-Inspektion in Wetzlar, Gießen und ganz Hessen. 24/7 Notdienst & Festpreise.">
+    <meta name="keywords" content="Rohrreinigung Wetzlar, Abflussreinigung Hessen, Notdienst, Kanalsanierung, Verstopfung lösen, Kanalmaus24">
+    <link rel="canonical" href="https://www.kanalmaus24.de/" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Plumber",
+      "name": "Kanalmaus24",
+      "image": "https://www.kanalmaus24.de/images/kanalmaus24-logo-fachbetrieb-abflusstechnik.png",
+      "description": "Kanalmaus24 ist Ihr Fachbetrieb für Rohrreinigung, Kanalsanierung und TV-Inspektion in Wetzlar, Gießen und ganz Hessen. 24h Notdienst.",
+      "telephone": "+4916353723242",
+      "url": "https://www.kanalmaus24.de/",
+      "priceRange": "€€",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Gabelsbergerstraße 38",
+        "addressLocality": "Wetzlar",
+        "postalCode": "35576",
+        "addressCountry": "DE"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 50.552, 
+        "longitude": 8.497
+      },
+      "areaServed": {
+        "@type": "State",
+        "name": "Hessen"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "00:00",
+          "closes": "23:59"
+        }
+      ]
+    }
+    </script>
+
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <style>
+
+/* LOKALE SCHRIFTARTEN (Datenschutz-Konform) */
+    @font-face {
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url('fonts/inter-v13-latin-regular.woff2') format('woff2'),
+             url('fonts/inter-v13-latin-regular.woff') format('woff');
+    }
+    @font-face {
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: url('fonts/inter-v13-latin-600.woff2') format('woff2'),
+             url('fonts/inter-v13-latin-600.woff') format('woff');
+    }
+    @font-face {
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url('fonts/inter-v13-latin-700.woff2') format('woff2'),
+             url('fonts/inter-v13-latin-700.woff') format('woff');
+    }
+    @font-face {
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 800;
+        font-display: swap;
+        src: url('fonts/inter-v13-latin-800.woff2') format('woff2'),
+             url('fonts/inter-v13-latin-800.woff') format('woff');
+    }
+
+        body { font-family: 'Inter', sans-serif; background: #f8fafc; color: #111827; margin: 0; overflow-x: hidden; }
+        
+        header { 
+            position: fixed; 
+            top: 0; 
+            width: 100%; 
+            /* Neu: Halb-Transparentes "Milchglas" */
+            background: rgba(255, 255, 255, 0.85); 
+            backdrop-filter: blur(12px); /* Der Weichzeichner-Effekt */
+            -webkit-backdrop-filter: blur(12px); /* Für iPhones wichtig */
+            z-index: 1000; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            padding: 0.75rem 2rem; 
+            box-shadow: 0 4px 20px rgba(0,0,0,.05); 
+            border-bottom: 1px solid rgba(255,255,255,0.5);
+        }
+
+        .logo-img { height: 55px; transition: transform 0.3s; }
+        .logo-img:hover { transform: scale(1.05); }
+
+        /* ZERTIFIKATE: Mobil sichtbar, Laptop groß */
+        .header-certs img { 
+            height: 28px; 
+            width: auto; 
+            object-fit: contain; 
+            animation: float-and-shine 4s ease-in-out infinite; 
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        @media(min-width: 1024px) {
+            .header-certs img { 
+                height: 48px; 
+            }
+        }
+        .cert-wrapper:hover img { transform: rotateY(180deg) scale(1.1); filter: drop-shadow(0 10px 15px rgba(29, 78, 216, 0.2)); }
+
+        @keyframes float-and-shine {
+            0%, 100% { transform: translateY(0) rotateY(0deg); }
+            50% { transform: translateY(-5px) rotateY(15deg); }
+        }
+
+        header nav a { font-weight: 700; color: #1e3a8a; margin-left: 2rem; transition: all 0.3s; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; }
+        header nav a:hover { color: #2563EB; transform: translateY(-2px); }
+
+        .hero { 
+            /* Verlauf bleibt gleich */
+            background: radial-gradient(circle at 20% 50%, #00d2ff 0%, #3a7bd5 50%, #003366 100%);
+            min-height: 85vh; 
+            display: flex; 
+            align-items: center; 
+            
+            /* WICHTIG: margin-top auf 0, damit es ganz oben anfängt */
+            margin-top: 0; 
+            /* WICHTIG: Mehr Innenabstand oben, damit der Text nicht hinterm Header klebt */
+            padding-top: 140px; 
+            padding-bottom: 60px;
+            
+            position: relative;
+            overflow: hidden;
+            color: white;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(135deg, rgba(255,255,255,0.2) 0%, transparent 100%);
+            pointer-events: none;
+        }
+
+        .hero-bubble { background: transparent; padding: 0; max-width: 650px; box-shadow: none; z-index: 10; }
+        .hero-bubble h1 { 
+            font-size: 2.5rem; 
+            font-weight: 800; 
+            color: #ffffff; 
+            line-height: 1.2; 
+            margin-bottom: 1.5rem; 
+            text-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .hero-text-p { color: rgba(255,255,255,0.95); font-weight: 500; }
+        .hero-list { color: #ffffff; }
+
+        /* NEUER BUTTON STYLE (Cyan Verlauf) */
+        .btn-shiny {
+            background: linear-gradient(to right, #00d2ff, #2563EB);
+            color: white;
+            border: 2px solid rgba(255,255,255,0.2);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .btn-shiny:hover {
+            filter: brightness(1.1);
+            transform: scale(1.05);
+            box-shadow: 0 15px 30px rgba(0, 210, 255, 0.4);
+        }
+
+        .expert-img {
+            max-height: 85vh; width: auto; object-fit: contain;
+            mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+            -webkit-mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+             filter: drop-shadow(0 20px 30px rgba(0,0,0,0.5));
+        }
+
+        .banner { 
+            position: fixed; 
+            top: 90px; /* Auf PC etwas tiefer wegen neuem Header */
+            left: 50%; 
+            transform: translateX(-50%); 
+            background: #dc2626; 
+            color: white; 
+            padding: 0.75rem 1.5rem; 
+            border-radius: 50px; 
+            font-weight: 700; 
+            z-index: 999; 
+            text-align: center; 
+            box-shadow: 0 10px 25px rgba(220,38,38,0.4); 
+            width: 90%; 
+            max-width: 600px; 
+            font-size: 0.9rem; /* Schrift etwas kleiner für Handys */
+        }
+
+        /* WICHTIG: Spezielle Regel für Handys, damit der "rote Strich" weggeht */
+        @media(max-width: 768px) {
+            .banner {
+                top: 145px !important; /* Auf Handy viel weiter runter schieben */
+                padding: 0.5rem 1rem;
+                font-size: 0.8rem;
+            }
+        }
+
+        .service-step { 
+            display: flex; align-items: center; gap: 3rem; margin-bottom: 4rem; 
+            background: white; padding: 2rem; border-radius: 2rem; box-shadow: 0 4px 20px rgba(0,0,0,0.05); 
+        }
+        .service-step:nth-child(even) { flex-direction: row-reverse; }
+        .service-step img { width: 450px; height: 300px; object-fit: cover; border-radius: 1.5rem; }
+        .service-step h3 { font-size: 1.75rem; font-weight: 800; color: #1e3a8a; margin-bottom: 1rem; }
+        .service-step p { color: #4b5563; line-height: 1.8; margin-bottom: 1.5rem; }
+
+        .service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; margin-top: 3rem; }
+        .service-card {
+            background: white; border-radius: 16px; padding: 2rem; text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05); transition: all 0.4s ease;
+            position: relative; overflow: hidden; border: 1px solid #f1f5f9;
+            display: flex; flex-direction: column; align-items: center;
+        }
+        .service-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(29, 78, 216, 0.15); border-color: #bfdbfe; }
+        .service-card::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0%; height: 4px; background: #1D4ED8; transition: width 0.4s ease; }
+        .service-card:hover::after { width: 100%; }
+
+        details { background: white; border: 1px solid #e2e8f0; border-radius: 12px; margin-bottom: 1rem; }
+        summary { padding: 1.25rem; font-weight: 700; cursor: pointer; display: flex; justify-content: space-between; list-style: none; }
+        summary::after { content: '+'; color: #1D4ED8; font-size: 1.5rem; }
+
+        .city-tag { background: #e2e8f0; color: #475569; padding: 0.5rem 1rem; border-radius: 50px; font-size: 0.85rem; margin: 0.25rem; display: inline-block; }
+
+        #button-container { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; z-index: 2000; width: 95%; max-width: 500px; }
+        .call-btn { background: #2563EB; flex: 1; text-align: center; padding: 1.1rem; border-radius: 50px; color: white; font-weight: 800; text-decoration: none; box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4); }
+        .whatsapp-btn { background: #25D366; flex: 1; text-align: center; padding: 1.1rem; border-radius: 50px; color: white; font-weight: 800; text-decoration: none; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4); }
+
+        @media(max-width:768px){
+            .hero { flex-direction: column; text-align: center; height: auto; padding-top: 100px; padding-bottom: 40px; }
+            .hero-bubble { padding: 1rem; }
+            .expert-img { max-height: 40vh; margin-top: 2rem; }
+            .service-step { flex-direction: column !important; text-align: center; gap: 1.5rem; }
+            .service-step img { width: 100%; height: auto; }
+            header nav, .header-certs { display: flex; } /* Änderung für Mobile Zertifikate */
+            header nav { display: none; } /* Nur Navigation ausblenden, Zertifikate bleiben */
+            header { justify-content: center; flex-direction: column; gap: 10px; padding-bottom: 10px; }
+            .header-certs { order: 2; margin-top: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="flex items-center">
+        <img src="images/kanalmaus24-logo-fachbetrieb-abflusstechnik.png" alt="Kanalmaus24 Logo - Ihr zertifizierter Fachbetrieb für Rohrreinigung" class="logo-img">
+    </a>
+    
+    <div class="header-certs flex gap-3 md:gap-4 items-center">
+        <div class="cert-wrapper"><img src="images/tuev-zertifikat-rohrreinigung.png" alt="TÜV zertifizierte Qualität in der Rohrreinigung"></div>
+        <div class="cert-wrapper"><img src="images/hwk-mitglied-fachbetrieb.png" alt="Handwerkskammer Mitgliedsbetrieb Abflusstechnik"></div>
+        <div class="cert-wrapper"><img src="images/24h-abfluss-notdienst-badge.png" alt="24 Stunden Abfluss Notdienst verfügbar"></div>
+    </div>
+
+    <nav class="hidden lg:flex items-center">
+        <a href="index.html">Startseite</a>
+        <a href="dienstleistungen.html">Dienstleistungen</a>
+        <a href="erste-hilfe.html" style="color: #dc2626;">Abfluss dicht? Was nun?</a>
+        <a href="kontakt.html">Kontakt</a>
+    </nav>
+</header>
+
+<div class="banner" id="banner">Prüfe Verfügbarkeit...</div>
+
+<section class="hero">
+    <div class="max-w-7xl mx-auto px-4 w-full flex flex-col md:flex-row items-center justify-between gap-10 z-10 relative">
+        
+        <div data-aos="fade-right" class="md:w-1/2">
+            <article class="hero-bubble">
+                <span class="bg-white/20 text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest mb-6 inline-block shadow-lg border border-white/30">HERO NOTDIENST</span>
+                <h1>Rohrreinigung & Notdienst <br><span class="text-[#00d2ff]">in Wetzlar & Hessen</span></h1>
+                <p class="hero-text-p text-lg mb-6"><strong>Verstopfter Abfluss?</strong> Wir helfen sofort. Kanalmaus24 ist Ihr zertifizierter Fachbetrieb für Abflusstechnik in Wetzlar, Gießen und ganz Hessen.</p>
+                <ul class="hero-list mt-6 space-y-2 font-bold">
+                    <li>✅ Gratis Anfahrt bis 18 Uhr</li>
+                    <li>✅ Transparente Festpreise</li>
+                    <li>✅ 24/7 Notdienst – In 30-60 Min vor Ort</li>
+                </ul>
+                <div class="mt-8">
+                    <a href="tel:+4916353723242" class="inline-block btn-shiny px-8 py-4 rounded-full font-bold transition transform hover:scale-105">JETZT ANRUFEN</a>
+                </div>
+            </article>
+
+            <div class="mt-8 bg-white p-4 rounded-2xl shadow-2xl flex items-center gap-4 max-w-xs" data-aos="zoom-in" data-aos-delay="300">
+                <div class="font-black text-lg">
+                    <span class="text-blue-600">G</span><span class="text-red-500">o</span><span class="text-yellow-500">o</span><span class="text-blue-600">g</span><span class="text-green-500">l</span><span class="text-red-500">e</span>
+                </div>
+                <div>
+                    <div class="text-yellow-400 text-lg leading-none">★★★★★</div>
+                    <p class="text-[10px] font-bold text-gray-500 uppercase mt-1 text-gray-800">12.000+ Kundenbewertungen</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="md:w-1/2 flex justify-end items-end self-end mt-10 md:mt-0" data-aos="fade-left">
+            <img src="images/fachmann-abflussnotdienst-zertifiziert.png" alt="Zertifizierter Kanalmaus24 Experte für Rohrreinigung und Notdienst" class="expert-img">
+        </div>
+
+    </div>
+</section>
+
+<section class="py-20 bg-white border-b">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+        <h2 class="text-3xl font-extrabold text-blue-900 mb-12 uppercase tracking-wide">In 3 einfachen Schritten zum freien Rohr</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div data-aos="fade-up">
+                <div class="w-20 h-20 bg-blue-600 text-white text-3xl font-bold flex items-center justify-center rounded-full mx-auto mb-6 shadow-lg">1</div>
+                <h3 class="font-bold text-xl mb-3 text-gray-800">Kostenlose Erstberatung</h3>
+                <p class="text-gray-600">Schildern Sie uns Ihr Problem am Telefon. Wir geben Ihnen eine erste Einschätzung und schicken sofort ein Team los.</p>
+            </div>
+            <div data-aos="fade-up" data-aos-delay="100">
+                <div class="w-20 h-20 bg-blue-600 text-white text-3xl font-bold flex items-center justify-center rounded-full mx-auto mb-6 shadow-lg">2</div>
+                <h3 class="font-bold text-xl mb-3 text-gray-800">Transparenter Festpreis</h3>
+                <p class="text-gray-600">Nach der Begutachtung vor Ort nennen wir Ihnen einen garantierten Festpreis. Sie behalten die volle Kostenkontrolle.</p>
+            </div>
+            <div data-aos="fade-up" data-aos-delay="200">
+                <div class="w-20 h-20 bg-blue-600 text-white text-3xl font-bold flex items-center justify-center rounded-full mx-auto mb-6 shadow-lg">3</div>
+                <h3 class="font-bold text-xl mb-3 text-gray-800">Saubere Erledigung</h3>
+                <p class="text-gray-600">Unsere Experten lösen die Verstopfung fachmännisch und hinterlassen den Einsatzort absolut sauber.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-20 bg-blue-50">
+    <div class="max-w-4xl mx-auto px-4">
+        <div class="bg-white p-10 rounded-3xl shadow-2xl text-center border border-blue-100">
+            <h2 class="text-2xl font-extrabold text-blue-900 mb-8 uppercase">Interaktiver Preis-Check</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                <div class="price-option p-6 rounded-xl border-2 border-gray-100 hover:border-blue-500 cursor-pointer transition bg-gray-50" onclick="selectPrice(this, 'Küche / Spüle', 'Ab 99€')">
+                    <img src="images/icon-verstopfung-kueche.png" alt="Icon für Küchenverstopfung Spüle" class="h-12 mx-auto mb-2">
+                    <span class="text-xs font-bold uppercase">Küche</span>
+                </div>
+                <div class="price-option p-6 rounded-xl border-2 border-gray-100 hover:border-blue-500 cursor-pointer transition bg-gray-50" onclick="selectPrice(this, 'WC / Bad', 'Ab 119€')">
+                    <img src="images/icon-verstopfung-wc-toilette.png" alt="Icon für WC Toilette Verstopfung" class="h-12 mx-auto mb-2">
+                    <span class="text-xs font-bold uppercase">WC / Bad</span>
+                </div>
+                <div class="price-option p-6 rounded-xl border-2 border-gray-100 hover:border-blue-500 cursor-pointer transition bg-gray-50" onclick="selectPrice(this, 'Kanal / Leitung', 'Ab 149€')">
+                    <img src="images/icon-verstopfung-kanal-grundleitung.png" alt="Icon für Kanalreinigung" class="h-12 mx-auto mb-2">
+                    <span class="text-xs font-bold uppercase">Kanal</span>
+                </div>
+                <div class="price-option p-6 rounded-xl border-2 border-gray-100 hover:border-blue-500 cursor-pointer transition bg-gray-50" onclick="selectPrice(this, 'TV-Inspektion', 'Ab 129€')">
+                    <img src="images/icon-tv-inspektion-kamera.png" alt="Icon für TV Kamera Untersuchung" class="h-12 mx-auto mb-2">
+                    <span class="text-xs font-bold uppercase">TV-Check</span>
+                </div>
+            </div>
+            <div id="price-result" class="hidden p-6 bg-blue-900 text-white rounded-2xl mb-8 animate-pulse shadow-inner">
+                <p id="price-text" class="text-xl font-bold"></p>
+                <p class="text-xs opacity-70 mt-2">* Verbindlicher Festpreis erst nach Begutachtung vor Ort.</p>
+            </div>
+            <a href="tel:+4916353723242" class="inline-block btn-shiny px-10 py-4 rounded-full font-bold transition-all transform hover:scale-105">JETZT TERMIN ANFRAGEN</a>
+        </div>
+    </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-4 py-20">
+    <h2 class="text-4xl font-extrabold text-center text-blue-900 mb-16">Unsere Fachdienstleistungen im Detail</h2>
+    
+    <div class="service-step" data-aos="fade-up">
+        <img src="images/elektromechanische-rohrreinigung-spirale.jpg" alt="Fachmann führt elektromechanische Rohrreinigung mit Spirale durch">
+        <div>
+            <h3>Rohr- und Abflussreinigung</h3>
+            <p>Egal ob verstopfte Küchenspüle, eine überlaufende Toilette oder ein blockierter Abfluss in der Dusche – wir lösen jedes Problem. Mit modernen Motorspiralen und mechanischen Werkzeugen entfernen wir Ablagerungen wie Fett, Haare und Kalkrückstände schonend und effektiv aus Ihren Rohren.</p>
+            <p>Unser Team sorgt dafür, dass das Wasser wieder ungehindert fließen kann, und gibt Ihnen wertvolle Tipps zur Vorbeugung künftiger Verstopfungen.</p>
+            <a href="dienstleistungen.html" class="text-blue-600 font-bold hover:underline">Mehr erfahren →</a>
+        </div>
+    </div>
+    
+    <div class="service-step" data-aos="fade-up">
+        <img src="images/hochdruckspuelung-kanalreinigung-aussen.jpg" alt="Hochdruckspülwagen im Einsatz bei Kanalreinigung">
+        <div>
+            <h3>Hochdruck-Kanalreinigung</h3>
+            <p>Bei hartnäckigen Blockaden in den Hauptleitungen oder im Außenbereich setzen wir auf Hochdruck-Spültechnik. Mit bis zu 150 Bar Wasserdruck werden die Leitungen von innen "freigeschossen". Dabei werden selbst Wurzeleinwüchse oder grobe Verschlammungen entfernt, ohne die Rohrwand zu beschädigen.</p>
+            <p>Diese Methode ist besonders nachhaltig und reinigt das Rohr bis auf die ursprüngliche Oberfläche, was eine schnelle Neuverschmutzung verhindert.</p>
+            <a href="dienstleistungen.html" class="text-blue-600 font-bold hover:underline">Mehr erfahren →</a>
+        </div>
+    </div>
+    
+    <div class="service-step" data-aos="fade-up">
+        <img src="images/tv-kanaluntersuchung-kamera-monitor.jpg" alt="Monitor einer TV-Kanaluntersuchung zur Schadensanalyse">
+        <div>
+            <h3>TV-Kanaluntersuchung & Ortung</h3>
+            <p>Um die genaue Ursache für wiederkehrende Probleme zu finden, nutzen wir hochauflösende Kanalkameras. Wir befahren Ihre Leitungen und dokumentieren den Zustand digital. So finden wir Risse, Rohrbrüche oder Verschiebungen zentimetergenau.</p>
+            <p>Dies spart Ihnen im Ernstfall teure Aufgrabearbeiten, da wir den Schaden punktgenau lokalisieren und eine gezielte Sanierung vorschlagen können.</p>
+            <a href="dienstleistungen.html" class="text-blue-600 font-bold hover:underline">Mehr erfahren →</a>
+        </div>
+    </div>
+
+    <div class="service-step" data-aos="fade-up">
+        <img src="images/grabenlose-inlinersanierung-rohr-im-rohr.jpg" alt="Schema der grabenlosen Inliner-Sanierung Rohr-im-Rohr Verfahren">
+        <div>
+            <h3>Inlinerverfahren / Grabungslose Instandsetzung</h3>
+            <p>Ein Rohrbruch muss heute nicht mehr zwangsläufig bedeuten, dass Garten oder Bodenplatten aufgehoben werden müssen. Mit unserem modernen Inlinerverfahren reparieren wir defekte Leitungen von innen.</p>
+            <p>Dabei wird ein mit Kunstharz getränkter Textilschlauch in das defekte Rohr eingeführt und unter Druck ausgehärtet. Das Ergebnis ist ein "Rohr im Rohr", das oft stabiler ist als das Original – ganz ohne Baggerarbeiten und ohne große Baustelle.</p>
+            <a href="dienstleistungen.html" class="text-blue-600 font-bold hover:underline">Mehr zur grabungslosen Sanierung →</a>
+        </div>
+    </div>
+
+    <div class="mt-24 pt-10 border-t border-gray-200 text-center">
+    <h2 class="text-3xl font-extrabold text-gray-800 mb-4">Schnellzugriff</h2>
+    <p class="text-gray-500 mb-10 max-w-2xl mx-auto">Wählen Sie den Bereich, in dem Sie Hilfe benötigen, für eine schnelle Übersicht unserer Fachbereiche.</p>
+    
+    <div class="service-grid">
+        <div class="service-card" data-aos="flip-left">
+            <div class="w-16 h-16 mb-4 flex items-center justify-center bg-blue-50 rounded-full text-4xl shadow-sm">
+                🚿
+            </div>
+            <h3>Rohrreinigung</h3>
+            <p>Sofortige Beseitigung von Verstopfungen in privaten Haushalten.</p>
+            <a href="dienstleistungen.html" class="learn-more-link">Details ansehen <span>→</span></a>
+        </div>
+
+        <div class="service-card" data-aos="flip-left" data-aos-delay="100">
+            <div class="w-16 h-16 mb-4 flex items-center justify-center bg-blue-50 rounded-full text-4xl shadow-sm">
+                🌀
+            </div>
+            <h3>Kanalreinigung</h3>
+            <p>Hochdruck-Reinigung für Gewerbe und öffentliche Netze.</p>
+            <a href="dienstleistungen.html" class="learn-more-link">Details ansehen <span>→</span></a>
+        </div>
+
+        <div class="service-card" data-aos="flip-left" data-aos-delay="200">
+            <div class="w-16 h-16 mb-4 flex items-center justify-center bg-blue-50 rounded-full text-4xl shadow-sm">
+                📹
+            </div>
+            <h3>Kameracheck</h3>
+            <p>Professionelle Untersuchung zur Leckortung und Zustandskontrolle.</p>
+            <a href="dienstleistungen.html" class="learn-more-link">Details ansehen <span>→</span></a>
+        </div>
+
+        <div class="service-card" data-aos="flip-left" data-aos-delay="300">
+            <div class="w-16 h-16 mb-4 flex items-center justify-center bg-blue-50 rounded-full text-4xl shadow-sm">
+                🛠️
+            </div>
+            <h3>Inliner-Sanierung</h3>
+            <p>Reparatur von Abwassersystemen ohne Stemmarbeiten (Inlinerverfahren).</p>
+            <a href="dienstleistungen.html" class="learn-more-link">Details ansehen <span>→</span></a>
+        </div>
+    </div>
+
+<section class="py-20 bg-blue-600 relative overflow-hidden text-white">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_20%_50%,#00d2ff_0%,#3a7bd5_50%,#003366_100%)]"></div>
+    
+    <div class="max-w-4xl mx-auto px-4 flex flex-col md:flex-row items-center gap-12 relative z-10">
+        <div class="md:w-1/2">
+            <h2 class="text-3xl font-extrabold mb-4">Rückruf innerhalb von 10 Minuten?</h2>
+            <p class="text-blue-100 text-lg mb-6">Wir rufen Sie sofort zurück und besprechen Ihr Anliegen persönlich. Kostenlos und unverbindlich.</p>
+            <div class="flex items-center gap-4">
+                <span class="text-sm font-bold opacity-80">Über 12.000 zufriedene Kunden</span>
+            </div>
+        </div>
+        <div class="md:w-1/2 w-full bg-white p-8 rounded-3xl shadow-2xl">
+            <form action="#" class="space-y-4">
+                <input type="text" placeholder="Ihr Name" class="w-full bg-gray-50 border border-gray-200 rounded-xl p-4 text-gray-800 focus:outline-blue-500">
+                <input type="tel" placeholder="Ihre Telefonnummer" required class="w-full bg-gray-50 border border-gray-200 rounded-xl p-4 text-gray-800 focus:outline-blue-500">
+                <button type="submit" class="w-full bg-green-500 hover:bg-green-600 text-white font-bold py-4 rounded-xl shadow-lg transition transform hover:scale-[1.02]">📞 RÜCKRUF ANFORDERN</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<section class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-10 text-center mb-20">
+        <div class="p-10 bg-gray-50 rounded-3xl shadow-sm border border-gray-100" data-aos="zoom-in">
+            <div class="text-5xl mb-6">🛡️</div>
+            <h4 class="text-xl font-extrabold mb-4">Festpreis-Garantie</h4>
+            <p class="text-gray-600">Keine bösen Überraschungen am Ende. Wir vereinbaren den Preis vor Beginn der Arbeiten.</p>
+        </div>
+        <div class="p-10 bg-gray-50 rounded-3xl shadow-sm border border-gray-100" data-aos="zoom-in" data-aos-delay="100">
+            <div class="text-5xl mb-6">🧼</div>
+            <h4 class="text-xl font-extrabold mb-4">Sauberkeits-Kodex</h4>
+            <p class="text-gray-600">Wir arbeiten mit sauberen Geräten und hinterlassen Ihren Einsatzort ordentlich.</p>
+        </div>
+        <div class="p-10 bg-gray-50 rounded-3xl shadow-sm border border-gray-100" data-aos="zoom-in" data-aos-delay="200">
+            <div class="text-5xl mb-6">⌛</div>
+            <h4 class="text-xl font-extrabold mb-4">Express-Service</h4>
+            <p class="text-gray-600">In Notfällen sind wir durch unsere lokalen Stationen extrem schnell bei Ihnen.</p>
+        </div>
+    </div>
+    
+    <div id="stats-section" class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center border-t pt-16">
+        <div><div class="text-5xl font-black text-blue-600" id="count1">0</div><div class="text-xs font-bold uppercase text-gray-400 mt-2">Einsätze pro Jahr</div></div>
+        <div><div class="text-5xl font-black text-blue-600" id="count2">0</div><div class="text-xs font-bold uppercase text-gray-400 mt-2">Städte in DE</div></div>
+        <div><div class="text-5xl font-black text-blue-600" id="count3">0</div><div class="text-xs font-bold uppercase text-gray-400 mt-2">Minuten Wartezeit</div></div>
+        <div><div class="text-5xl font-black text-blue-600" id="count4">0</div><div class="text-xs font-bold uppercase text-gray-400 mt-2">Glückliche Kunden</div></div>
+    </div>
+</section>
+
+<section class="max-w-4xl mx-auto px-4 py-20">
+    <h2 class="text-3xl font-extrabold text-center text-gray-800 mb-12 uppercase tracking-tighter">Häufige Fragen & Antworten</h2>
+    <div class="space-y-4">
+        <details>
+            <summary>Was kostet eine Rohrreinigung bei Ihnen?</summary>
+            <div class="p-6 text-gray-600 leading-relaxed bg-gray-50 rounded-b-xl border-x border-b">
+                Unsere Preise orientieren sich am Aufwand und der Art der Verstopfung. Eine einfache Abflussreinigung in der Küche beginnt oft schon bei ca. 99€. Wir nennen Ihnen nach einer kurzen Begutachtung vor Ort immer einen verbindlichen Festpreis.
+            </div>
+        </details>
+        <details>
+            <summary>Arbeiten Sie auch am Wochenende?</summary>
+            <div class="p-6 text-gray-600 leading-relaxed bg-gray-50 rounded-b-xl border-x border-b">
+                Ja, unser Notdienst ist 365 Tage im Jahr, 24 Stunden am Tag für Sie besetzt. Auch am Sonntag oder an gesetzlichen Feiertagen schicken wir sofort einen Monteur los.
+            </div>
+        </details>
+        <details>
+            <summary>Wie kann ich die Kosten für die Rohrreinigung bezahlen?</summary>
+            <div class="p-6 text-gray-600 leading-relaxed bg-gray-50 rounded-b-xl border-x border-b">
+                Bei uns können Sie bequem per EC-Karte direkt beim Monteur vor Ort oder in bar bezahlen. Sie erhalten selbstverständlich eine ordentliche Rechnung mit ausgewiesener Mehrwertsteuer.
+            </div>
+        </details>
+    </div>
+</section>
+
+<section class="bg-gray-50 py-20 px-4 text-center border-t">
+    <h2 class="text-2xl font-bold text-gray-800 mb-10">Wir sind regional für Sie im Einsatz</h2>
+    <div class="max-w-6xl mx-auto flex flex-wrap justify-center gap-3">
+        
+        <a href="rohrreinigung-frankfurt-am-main.html" class="city-tag font-bold text-blue-700 bg-blue-100 hover:bg-blue-600 hover:text-white transition shadow-sm">Frankfurt am Main</a>
+        <a href="rohrreinigung-wiesbaden.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Wiesbaden</a>
+        <a href="rohrreinigung-kassel.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Kassel</a>
+        <a href="rohrreinigung-darmstadt.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Darmstadt</a>
+        <a href="rohrreinigung-offenbach.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Offenbach</a>
+        
+        <a href="rohrreinigung-wetzlar.html" class="city-tag font-bold text-blue-700 bg-blue-100 hover:bg-blue-600 hover:text-white transition shadow-sm">Wetzlar</a>
+        <a href="rohrreinigung-giessen.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Gießen</a>
+        
+        <a href="rohrreinigung-hanau.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Hanau</a>
+        <a href="rohrreinigung-marburg.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Marburg</a>
+        <a href="rohrreinigung-fulda.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Fulda</a>
+        <a href="rohrreinigung-ruesselsheim.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Rüsselsheim</a>
+        <a href="rohrreinigung-bad-homburg.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Bad Homburg</a>
+        <a href="rohrreinigung-oberursel.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Oberursel</a>
+        <a href="rohrreinigung-limburg-an-der-lahn.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Limburg an der Lahn</a>
+        <a href="rohrreinigung-maintal.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Maintal</a>
+        <a href="rohrreinigung-rodgau.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Rodgau</a>
+        <a href="rohrreinigung-dreieich.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Dreieich</a>
+        <a href="rohrreinigung-bensheim.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Bensheim</a>
+        <a href="rohrreinigung-hofheim-am-taunus.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Hofheim am Taunus</a>
+        <a href="rohrreinigung-bad-hersfeld.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Bad Hersfeld</a>
+        <a href="rohrreinigung-friedberg.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Friedberg</a>
+        <a href="rohrreinigung-langen.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Langen</a>
+        <a href="rohrreinigung-taunusstein.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Taunusstein</a>
+        <a href="rohrreinigung-kelkheim.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Kelkheim</a>
+        <a href="rohrreinigung-moerfelden-walldorf.html" class="city-tag hover:bg-blue-600 hover:text-white transition shadow-sm">Mörfelden-Walldorf</a>
+    </div>
+</section>
+
+<section class="py-24 bg-white border-t border-gray-100">
+    <div class="max-w-7xl mx-auto px-4">
+        
+        <div class="text-center mb-16">
+            <div class="inline-flex items-center gap-3 bg-white py-2 px-6 rounded-full shadow-lg border border-gray-100 mb-6 animate-pulse">
+                <span class="text-2xl">⭐</span>
+                <span class="font-black text-gray-800 tracking-wide">5,0 / 5,0 STERNE</span>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google" class="h-6 ml-2">
+            </div>
+            <h2 class="text-3xl md:text-4xl font-black text-blue-900 mb-4 uppercase">Kundenstimmen aus der Region</h2>
+            <p class="text-gray-500 max-w-2xl mx-auto font-medium">Wir geben jeden Tag 100%, damit Sie zufrieden sind. Hier sind aktuelle Meinungen unserer Kunden.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div class="bg-slate-50 p-8 rounded-[2rem] border border-gray-100 relative hover:-translate-y-2 transition duration-300 shadow-lg">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-md">M</div>
+                    <div>
+                        <div class="font-bold text-gray-900">Markus Weber</div>
+                        <div class="text-xs text-gray-500 font-bold uppercase flex items-center gap-1">
+                            <span class="text-blue-500">●</span> Google Rezension
+                        </div>
+                    </div>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="G" class="w-6 h-6 ml-auto opacity-40">
+                </div>
+                <div class="flex text-yellow-400 mb-4 text-lg">★★★★★</div>
+                <p class="text-gray-600 italic leading-relaxed">
+                    "Schnell, freundlich und absolut sauber gearbeitet! Hatten eine Verstopfung in der Küche am Wochenende. Der Notdienst war innerhalb von 45 Minuten da. Klare Empfehlung!"
+                </p>
+            </div>
+
+            <div class="bg-slate-50 p-8 rounded-[2rem] border border-gray-100 relative hover:-translate-y-2 transition duration-300 shadow-lg">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-md">S</div>
+                    <div>
+                        <div class="font-bold text-gray-900">Sabine K.</div>
+                        <div class="text-xs text-gray-500 font-bold uppercase flex items-center gap-1">
+                            <span class="text-blue-500">●</span> Google Rezension
+                        </div>
+                    </div>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="G" class="w-6 h-6 ml-auto opacity-40">
+                </div>
+                <div class="flex text-yellow-400 mb-4 text-lg">★★★★★</div>
+                <p class="text-gray-600 italic leading-relaxed">
+                    "Sehr netter Kundenservice. Der Preis war genau wie vorher besprochen (Festpreis), keine versteckten Kosten. Vielen Dank an das gesamte Team für die schnelle Hilfe!"
+                </p>
+            </div>
+
+            <div class="bg-slate-50 p-8 rounded-[2rem] border border-gray-100 relative hover:-translate-y-2 transition duration-300 shadow-lg">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center text-white font-bold text-xl shadow-md">H</div>
+                    <div>
+                        <div class="font-bold text-gray-900">Hausverwaltung Meyer</div>
+                        <div class="text-xs text-gray-500 font-bold uppercase flex items-center gap-1">
+                            <span class="text-blue-500">●</span> Google Rezension
+                        </div>
+                    </div>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="G" class="w-6 h-6 ml-auto opacity-40">
+                </div>
+                <div class="flex text-yellow-400 mb-4 text-lg">★★★★★</div>
+                <p class="text-gray-600 italic leading-relaxed">
+                    "Arbeiten seit Jahren mit Kanalmaus24 zusammen. Immer zuverlässig, Kamera-Nachweis gibt es direkt dazu. Für uns der beste Partner in der Region Wetzlar."
+                </p>
+            </div>
+
+        </div>
+        
+        <div class="text-center mt-12">
+            <a href="https://g.page/r/DeinGoogleLink" target="_blank" class="inline-flex items-center gap-2 text-gray-500 font-bold hover:text-blue-600 transition border-b-2 border-transparent hover:border-blue-600 pb-1">
+                <span>Alle Bewertungen auf Google lesen</span>
+                <span>→</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="max-w-6xl mx-auto px-4 pb-32">
+    <div class="h-[450px] w-full rounded-[2.5rem] overflow-hidden shadow-2xl border border-gray-200 relative">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2534.1243093379653!2d8.501673275443826!3d50.56905297881853!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x481a8e95ed9a0b17%3A0xfdae00dc917e106a!2sKanalmaus24!5e0!3m2!1sde!2sde!4v1767890579057!5m2!1sde!2sde" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        
+        <div class="absolute bottom-6 left-6 bg-white px-5 py-2 rounded-xl shadow-lg text-sm font-bold text-blue-900 border border-gray-100 flex items-center gap-2">
+            📍 Unser Einsatzgebiet
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-white border-t border-gray-100 text-gray-600 text-sm leading-relaxed">
+    <div class="max-w-5xl mx-auto px-4">
+        <h3 class="text-xl font-bold text-gray-800 mb-6">Ihr zuverlässiger Partner für Rohrreinigung im Lahn-Dill-Kreis und Mittelhessen</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            <div>
+                <p class="mb-4">
+                    Als zertifizierter <strong>Fachbetrieb für Abflusstechnik</strong> ist Kanalmaus24 Ihre erste Anlaufstelle bei Rohrverstopfungen aller Art. Unser Einzugsgebiet erstreckt sich von unserem Standort in <strong>Wetzlar</strong> über <strong>Gießen</strong>, <strong>Herborn</strong> bis hin ins gesamte Rhein-Main-Gebiet. Wir wissen, dass ein verstopftes WC oder eine überlaufende Spüle keinen Aufschub duldet. Deshalb ist unser <strong>24h Notdienst</strong> an 365 Tagen im Jahr für Sie einsatzbereit – auch an Wochenenden und Feiertagen.
+                </p>
+                <p class="mb-4">
+                    Unsere Einsatzfahrzeuge sind mit modernster Technik ausgestattet. Dazu gehören elektromechanische <strong>Rohrreinigungsspiralen</strong> für hartnäckige Verkalkungen und Wurzeleinwuchs sowie Hochdruck-Spülgeräte für die gründliche <strong>Kanalreinigung</strong>. Wir setzen auf Transparenz: Vor Beginn der Arbeiten erhalten Sie eine klare Einschätzung und arbeiten oft zum <strong>Festpreis</strong>, um Ihnen böse Überraschungen auf der Rechnung zu ersparen.
+                </p>
+            </div>
+            <div>
+                <p class="mb-4">
+                    Neben der akuten Beseitigung von Verstopfungen in Küche, Bad und Keller bieten wir auch präventive Maßnahmen an. Eine regelmäßige <strong>TV-Kanaluntersuchung</strong> mit unserer Spezialkamera deckt frühzeitig Risse, Muffenversätze oder Rohbrüche auf. Sollte ein Schaden festgestellt werden, bieten wir mit der <strong>grabenlosen Kanalsanierung (Inliner-Verfahren)</strong> eine kosteneffiziente Methode an, Rohre von innen zu reparieren, ohne Ihren Garten oder Hof aufgraben zu müssen.
+                </p>
+                <p>
+                    Vertrauen Sie auf jahrelange Erfahrung und hunderte zufriedene Kunden in <strong>Hessen</strong>. Egal ob Privathaushalt, Hausverwaltung oder Gewerbebetrieb – Kanalmaus24 sorgt schnell, sauber und fachgerecht für freie Rohre. Rufen Sie uns an, wenn das Wasser nicht mehr abläuft!
+                </p>
+            </div>
+        </div>
+
+        <div class="mt-8 pt-8 border-t border-gray-100">
+            <p class="text-xs text-gray-400 font-medium text-center">
+                Häufig gesucht: Rohrreinigung Wetzlar Notdienst | Abflussreinigung Gießen Kosten | Kanalreinigung Herborn | Verstopfung Toilette lösen | Rohrreiniger in meiner Nähe | Kanalsanierung Hessen | Dichtheitsprüfung Abwasser | Kanalmaus24 Erfahrungen
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-gray-900 text-white pt-16 pb-32 px-6 text-center">
+    <div class="max-w-6xl mx-auto">
+        <p class="font-black text-xl text-blue-400 mb-4 uppercase">Kanalmaus24 – Ihr Fachbetrieb</p>
+        <p class="text-gray-400 max-w-xl mx-auto mb-8">Professionelle Rohrreinigung, Kanalsanierung und Notdienst. Vertrauen Sie dem Experten für saubere Leitungen.</p>
+        <div class="text-sm border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-center gap-8 text-gray-500 uppercase font-bold">
+            <a href="impressum.html" class="hover:text-white">Impressum</a>
+            <a href="datenschutz.html" class="hover:text-white">Datenschutz</a>
+            <a href="kontakt.html" class="hover:text-white">Kontakt</a>
+        </div>
+    </div>
+</footer>
+
+<div id="cookie-banner" class="fixed bottom-24 left-4 right-4 md:left-10 md:right-auto md:w-96 bg-white p-6 rounded-2xl shadow-2xl border border-gray-200 z-[3000] hidden">
+    <div class="flex items-center gap-3 mb-4">
+        <span class="text-2xl">🍪</span>
+        <h4 class="font-bold text-gray-800">Datenschutz-Hinweis</h4>
+    </div>
+    <p class="text-xs text-gray-500 mb-6 leading-relaxed">Wir nutzen Cookies, um unsere Website für Sie zu optimieren und unsere Dienstleistungen stetig zu verbessern. Durch Klick auf "Akzeptieren" stimmen Sie der Nutzung zu.</p>
+    <div class="flex gap-3">
+        <button onclick="acceptCookies()" class="flex-1 bg-blue-600 text-white py-3 rounded-xl font-bold text-sm hover:bg-blue-700 transition shadow-lg">Akzeptieren</button>
+        <button onclick="acceptCookies()" class="flex-1 bg-gray-100 text-gray-500 py-3 rounded-xl font-bold text-sm hover:bg-gray-200">Ablehnen</button>
+    </div>
+</div>
+
+<div id="button-container">
+    <a href="tel:+4916353723242" class="call-btn">📞 JETZT ANRUFEN</a>
+    <a href="https://wa.me/4916353723242" class="whatsapp-btn">💬 WHATSAPP</a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+    AOS.init({ duration: 800, once: true });
+
+    function selectPrice(el, type, price) {
+        document.querySelectorAll('.price-option').forEach(opt => opt.classList.remove('border-blue-500', 'bg-blue-50'));
+        el.classList.add('border-blue-500', 'bg-blue-50');
+        const res = document.getElementById('price-result');
+        res.classList.remove('hidden');
+        document.getElementById('price-text').innerText = type + ": " + price;
+    }
+
+    function updateBanner() {
+        const target = new Date(); target.setHours(18,0,0,0);
+        const diff = target - new Date();
+        if (diff > 0) {
+            const h = Math.floor(diff/3600000);
+            const m = Math.floor((diff%3600000)/60000);
+            document.getElementById('banner').textContent = `Gratis Anfahrt noch für: ${h}h ${m}m`;
+        } else {
+            document.getElementById('banner').textContent = "24h Express-Notdienst – Wir sind für Sie da!";
+        }
+    }
+    setInterval(updateBanner, 60000); updateBanner();
+
+    function animateValue(id, start, end, duration) {
+        let obj = document.getElementById(id);
+        if(!obj) return;
+        let range = end - start;
+        let startTime = new Date().getTime();
+        let endTime = startTime + duration;
+        function run() {
+            let now = new Date().getTime();
+            let remaining = Math.max((endTime - now) / duration, 0);
+            let value = Math.round(end - (remaining * range));
+            obj.innerHTML = value + (id === 'count4' || id === 'count1' ? '+' : '');
+            if (value != end) setTimeout(run, 40);
+        }
+        run();
+    }
+    
+    let observerOptions = { root: null, rootMargin: '0px', threshold: 0.5 };
+    let observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                animateValue("count1", 0, 8500, 2000);
+                animateValue("count2", 0, 24, 2000);
+                animateValue("count3", 0, 45, 2000);
+                animateValue("count4", 0, 12000, 2000);
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+    let statsSection = document.getElementById('stats-section');
+    if(statsSection) { observer.observe(statsSection); }
+
+    if (!localStorage.getItem('cookiesAccepted')) {
+        setTimeout(() => document.getElementById('cookie-banner').classList.remove('hidden'), 2000);
+    }
+    function acceptCookies() {
+        localStorage.setItem('cookiesAccepted', 'true');
+        document.getElementById('cookie-banner').classList.add('hidden');
+    }
+</script>
+</body>
+</html>

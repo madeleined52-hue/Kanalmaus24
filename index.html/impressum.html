@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Impressum | Kanalmaus24</title>
+    <link rel="icon" type="image/png" href="images/kanalmaus24-logo-fachbetrieb-abflusstechnik.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, follow"> 
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+
+/* LOKALE SCHRIFTARTEN (Datenschutz-Konform) */
+    @font-face {
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url('fonts/inter-v20-latin-regular.woff2') format('woff2'),
+             url('fonts/inter-v20-latin-regular.woff') format('woff');
+    }
+    @font-face {
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: url('fonts/inter-v20-latin-600.woff2') format('woff2'),
+             url('fonts/inter-v20-latin-600.woff') format('woff');
+    }
+    @font-face {
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url('fonts/inter-v20-latin-700.woff2') format('woff2'),
+             url('fonts/inter-v20-latin-700.woff') format('woff');
+    }
+    @font-face {
+        font-family: 'Inter';
+        font-style: normal;
+        font-weight: 800;
+        font-display: swap;
+        src: url('fonts/inter-v20-latin-800.woff2') format('woff2'),
+             url('fonts/inter-v20-latin-800.woff') format('woff');
+    }
+
+        body { font-family: 'Inter', sans-serif; background: #f8fafc; color: #111827; display: flex; flex-direction: column; min-height: 100vh; }
+        
+        /* Neuer transparenter Header */
+        header { 
+            position: fixed; top: 0; width: 100%; 
+            background: rgba(255, 255, 255, 0.85); 
+            backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+            z-index: 1000; display: flex; justify-content: space-between; align-items: center; 
+            padding: 0.75rem 2rem; box-shadow: 0 4px 20px rgba(0,0,0,.05); border-bottom: 1px solid rgba(255,255,255,0.5);
+        }
+        .logo-img { height: 55px; }
+
+        .legal-content h1 { font-size: 2.5rem; font-weight: 800; color: #1e3a8a; margin-bottom: 2rem; }
+        .legal-content h2 { font-size: 1.5rem; font-weight: 700; color: #111827; margin-top: 2rem; margin-bottom: 1rem; }
+        .legal-content p { margin-bottom: 1rem; line-height: 1.6; color: #4b5563; }
+        .legal-content a { color: #2563EB; font-weight: 600; }
+        
+        /* Main Container mit Abstand für Header */
+        main { flex: 1; margin-top: 120px; margin-bottom: 60px; }
+        
+        @media(max-width:768px){
+            header { justify-content: center; }
+            header nav { display: none; }
+            main { margin-top: 100px; }
+            .legal-content h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="flex items-center">
+        <img src="images/kanalmaus24-logo-fachbetrieb-abflusstechnik.png" alt="Kanalmaus24 Logo" class="logo-img">
+    </a>
+    
+    <nav class="hidden lg:flex items-center gap-8 font-bold text-blue-900 uppercase text-sm">
+        <a href="index.html" class="hover:text-blue-600 transition">Startseite</a>
+        <a href="kontakt.html" class="hover:text-blue-600 transition">Kontakt</a>
+    </nav>
+</header>
+
+<main class="max-w-3xl mx-auto px-6 legal-content">
+    <h1>Impressum</h1>
+
+    <h2>Angaben gemäß § 5 TMG</h2>
+    <p>
+        <strong>Kanalmaus24</strong><br>
+        Inhaber: Ali-Özcan Günes<br>
+        Gabelsbergerstraße 38<br>
+        35576 Wetzlar<br>
+        Deutschland
+    </p>
+
+    <h2>Kontakt</h2>
+    <p>
+        Telefon: <a href="tel:+4916353723242">0163 537 23 242</a><br>
+        E-Mail: <a href="mailto:kontakt@kanalmaus24.net">kontakt@kanalmaus24.net</a>
+    </p>
+
+    <h2>Umsatzsteuer-ID</h2>
+    <p>
+        Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:<br>
+        <em>(Bitte Steuernummer oder USt-ID hier ergänzen, falls vorhanden)</em>
+    </p>
+
+    <h2>EU-Streitschlichtung</h2>
+    <p>
+        Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: 
+        <a href="https://ec.europa.eu/consumers/odr/" target="_blank">https://ec.europa.eu/consumers/odr/</a>.<br>
+        Unsere E-Mail-Adresse finden Sie oben im Impressum.
+    </p>
+
+    <h2>Verbraucherstreitbeilegung / Universalschlichtungsstelle</h2>
+    <p>
+        Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+    </p>
+
+    <h2>Haftung für Inhalte</h2>
+    <p>
+        Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
+    </p>
+</main>
+
+<footer class="bg-gray-900 text-white py-12 text-center mt-auto">
+    <div class="max-w-6xl mx-auto px-4">
+        <p class="text-gray-400 text-sm mb-4">© 2024 Kanalmaus24 - Alle Rechte vorbehalten.</p>
+        <div class="flex justify-center gap-6 text-sm font-bold text-gray-500 uppercase">
+            <a href="index.html" class="hover:text-white">Startseite</a>
+            <a href="datenschutz.html" class="hover:text-white">Datenschutz</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

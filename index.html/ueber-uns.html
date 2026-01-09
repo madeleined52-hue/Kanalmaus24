@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Über uns – KanalService</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<style>
+body { font-family:'Inter',sans-serif; margin:0; background:#f9fafb; color:#1f2937; }
+
+/* NAVIGATION */
+header { position:sticky; top:0; background:white; z-index:100; box-shadow:0 2px 8px rgba(0,0,0,.05); }
+header nav a { font-weight:600; }
+
+/* HERO */
+.hero {
+  background: url('images/hero.jpg') center/cover no-repeat;
+  color:white;
+  text-align:center;
+  padding:6rem 1rem;
+  position:relative;
+}
+.hero::before {
+  content:'';
+  position:absolute;
+  inset:0;
+  background: rgba(0,0,0,0.65);
+}
+.hero-content { position:relative; z-index:5; max-width:900px; margin:auto; }
+
+/* ABOUT SECTION */
+.about-section { max-width:6xl; margin:auto; padding:4rem 1.5rem; display:grid; gap:4rem; grid-template-columns:1fr 1fr; align-items:center; }
+.about-card { background:white; border-radius:1.5rem; padding:2rem; box-shadow:0 8px 24px rgba(0,0,0,.1); text-align:left; opacity:0; transform:translateY(50px); transition:all .5s; }
+.about-card img { width:100%; border-radius:1rem; margin-bottom:1rem; }
+
+/* RESPONSIVE */
+@media(max-width:1024px){ .about-section { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header>
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <div class="text-2xl font-bold text-cyan-600">KanalService</div>
+    <nav class="hidden md:flex space-x-8 font-medium">
+      <a href="index.html">Startseite</a>
+      <a href="dienstleistungen.html">Dienstleistungen</a>
+      <a href="ueber-uns.html" class="text-cyan-600">Über uns</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+    <a href="tel:+491634595110" class="bg-cyan-600 text-white px-4 py-2 rounded-lg font-semibold">Jetzt anrufen</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" data-aos="fade-down" data-aos-duration="1000">
+  <div class="hero-content">
+    <h1 class="text-5xl md:text-6xl font-bold mb-4">Über uns</h1>
+    <p class="text-xl max-w-3xl mx-auto">Erfahrung, Kompetenz und moderne Technik für Ihre Rohr- und Kanalsanierung.</p>
+  </div>
+</section>
+
+<!-- ABOUT / TEAM & PHILOSOPHIE -->
+<section class="about-section">
+  <!-- Team -->
+  <div class="about-card" data-aos="fade-up" data-aos-duration="800">
+    <img src="images/team.jpg" alt="Unser Team">
+    <h2>Unser Team</h2>
+    <p>Unser erfahrenes Team sorgt für professionelle Rohr- und Kanalsanierung. Wir arbeiten effizient, sauber und zuverlässig – 24/7 für unsere Kunden.</p>
+  </div>
+
+  <!-- Philosophie -->
+  <div class="about-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+    <img src="images/philosophie.jpg" alt="Unsere Philosophie">
+    <h2>Unsere Philosophie</h2>
+    <p>Wir legen Wert auf Nachhaltigkeit, moderne Technik und Transparenz. Jede Lösung ist individuell geplant, um langfristig optimale Ergebnisse zu erzielen.</p>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({ once:true, easing:'ease-out-cubic' });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Unsere Leistungen: Rohrreinigung, TV-Inspektion & Inliner-Sanierung | Kanalmaus24</title>
+    
+    <link rel="icon" type="image/png" href="images/kanalmaus24-logo-fachbetrieb-abflusstechnik.png">
+    <link rel="apple-touch-icon" href="images/kanalmaus24-logo-fachbetrieb-abflusstechnik.png">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta name="description" content="Kanalmaus24 Leistungen: Elektromechanische Rohrreinigung, Hochdruckspülung, TV-Kanaluntersuchung und grabenlose Inliner-Sanierung. Jetzt informieren!">
+    <meta name="keywords" content="Rohrreinigung, Kanalsanierung, Inlinerverfahren, Grabenlose Sanierung, TV-Inspektion, Hochdruckspülung, Wurzelfräsen, Dichtheitsprüfung">
+    <link rel="canonical" href="https://www.kanalmaus24.de/dienstleistungen.html" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <style>
+        body { font-family: 'Inter', sans-serif; background: #f8fafc; color: #1e293b; margin: 0; overflow-x: hidden; line-height: 1.7; }
+        
+        /* HEADER (Identisch zur Startseite) */
+        header { 
+            position: fixed; top: 0; width: 100%; background: rgba(255, 255, 255, 0.98); 
+            z-index: 1000; display: flex; justify-content: space-between; align-items: center; 
+            padding: 0.75rem 2rem; box-shadow: 0 4px 20px rgba(0,0,0,.08); backdrop-filter: blur(10px); 
+            border-bottom: 1px solid #f1f5f9;
+        }
+        .logo-img { height: 55px; transition: transform 0.3s; }
+        .logo-img:hover { transform: scale(1.05); }
+
+        .header-certs { display: flex; align-items: center; gap: 20px; }
+        .cert-wrapper { perspective: 1000px; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1)); }
+        .header-certs img { 
+            height: 48px; width: auto; object-fit: contain; 
+            animation: float-and-shine 4s ease-in-out infinite; 
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .cert-wrapper:hover img { transform: rotateY(180deg) scale(1.1); filter: drop-shadow(0 10px 15px rgba(29, 78, 216, 0.2)); }
+
+        @keyframes float-and-shine {
+            0%, 100% { transform: translateY(0) rotateY(0deg); }
+            50% { transform: translateY(-5px) rotateY(15deg); }
+        }
+
+        header nav a { font-weight: 700; color: #1e3a8a; margin-left: 2rem; transition: all 0.3s; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; }
+        header nav a:hover { color: #2563EB; transform: translateY(-2px); }
+
+        /* HERO AREA */
+        .hero { 
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            min-height: 50vh; display: flex; align-items: center; justify-content: center;
+            margin-top: 60px; text-align: center; color: white; padding: 0 20px;
+        }
+        .hero h1 { font-size: 3rem; font-weight: 900; margin-bottom: 1rem; }
+        .hero p { font-size: 1.25rem; color: #cbd5e1; max-width: 700px; margin: 0 auto; }
+
+        .banner { 
+            position: fixed; top: 80px; left: 50%; transform: translateX(-50%); 
+            background: #dc2626; color: white; padding: 0.75rem 1.5rem; 
+            border-radius: 50px; font-weight: 700; z-index: 999; text-align: center; 
+            box-shadow: 0 10px 25px rgba(220,38,38,0.4); width: 90%; max-width: 600px; 
+        }
+
+        /* Service Sektionen Styling */
+        .service-section { padding: 5rem 1rem; border-bottom: 1px solid #e2e8f0; }
+        .service-section:nth-child(even) { background-color: #ffffff; }
+        .service-section:nth-child(odd) { background-color: #f8fafc; }
+        
+        .service-container { max-width: 1200px; margin: 0 auto; display: flex; gap: 4rem; align-items: center; }
+        .service-text { flex: 1; }
+        .service-img { flex: 1; border-radius: 2rem; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        .service-img img { width: 100%; height: 400px; object-fit: cover; transition: transform 0.5s; }
+        .service-img:hover img { transform: scale(1.05); }
+
+        /* Reverse Layout für abwechselnde Optik */
+        .service-section:nth-child(odd) .service-container { flex-direction: row-reverse; }
+
+        h2 { font-size: 2.5rem; font-weight: 800; color: #1e3a8a; margin-bottom: 1.5rem; line-height: 1.2; }
+        h3 { font-size: 1.25rem; font-weight: 700; color: #334155; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem; }
+        
+        .check-list { margin-top: 1.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+        .check-list li { display: flex; align-items: center; gap: 0.5rem; font-weight: 500; font-size: 0.95rem; color: #475569; }
+        .check-list li::before { content: '✓'; color: #2563EB; font-weight: 900; background: #dbeafe; width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; }
+
+        #button-container { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px; z-index: 2000; width: 95%; max-width: 500px; }
+        .call-btn { background: #2563EB; flex: 1; text-align: center; padding: 1.1rem; border-radius: 50px; color: white; font-weight: 800; text-decoration: none; box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4); }
+        .whatsapp-btn { background: #25D366; flex: 1; text-align: center; padding: 1.1rem; border-radius: 50px; color: white; font-weight: 800; text-decoration: none; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4); }
+
+        @media(max-width:1024px){
+            .service-container { flex-direction: column !important; text-align: left; }
+            .service-img { width: 100%; }
+            .service-img img { height: 250px; }
+            .check-list { grid-template-columns: 1fr; }
+            header nav, .header-certs { display: none; }
+            header { justify-content: center; }
+            .hero h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="flex items-center">
+        <img src="images/kanalmaus24-logo-fachbetrieb-abflusstechnik.png" alt="Kanalmaus24 Logo - Ihr zertifizierter Fachbetrieb für Rohrreinigung" class="logo-img">
+    </a>
+    
+    <div class="header-certs">
+        <div class="cert-wrapper"><img src="images/tuev-zertifikat-rohrreinigung.png" alt="TÜV zertifizierte Qualität in der Rohrreinigung"></div>
+        <div class="cert-wrapper"><img src="images/hwk-mitglied-fachbetrieb.png" alt="Handwerkskammer Mitgliedsbetrieb Abflusstechnik"></div>
+        <div class="cert-wrapper"><img src="images/24h-abfluss-notdienst-badge.png" alt="24 Stunden Abfluss Notdienst verfügbar"></div>
+    </div>
+
+    <nav class="hidden lg:flex items-center">
+        <a href="index.html">Startseite</a>
+        <a href="dienstleistungen.html">Dienstleistungen</a>
+        <a href="erste-hilfe.html" style="color: #dc2626;">Abfluss dicht? Was nun?</a>
+        <a href="kontakt.html">Kontakt</a>
+    </nav>
+</header>
+
+<div class="banner" id="banner">Prüfe Verfügbarkeit...</div>
+
+<section class="hero">
+    <div data-aos="fade-up">
+        <span class="bg-blue-600 text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest mb-6 inline-block shadow-lg">Kompetenzzentrum</span>
+        <h1>Professionelle <span class="text-blue-400">Abflusstechnik</span></h1>
+        <p>Von der verstopften Küchenspüle bis zur komplexen Kanalsanierung. Wir bieten das gesamte Spektrum der modernen Abwassertechnik – alles aus einer Hand.</p>
+    </div>
+</section>
+
+<section id="rohrreinigung" class="service-section">
+    <div class="service-container">
+        <div class="service-text" data-aos="fade-right">
+            <h2>Elektromechanische Rohrreinigung</h2>
+            <p class="text-gray-600 mb-6 text-lg">Der Klassiker für den Innenbereich. Wenn der Abfluss in Küche, Bad oder Keller verstopft ist, setzen wir elektromechanische Motorspiralen ein. Diese sind flexibel, bogengängig und äußerst effektiv gegen Ablagerungen.</p>
+            <p class="text-gray-600">Wir nutzen verschiedene Aufsätze (Fräsen, Kettenschleudern, Schneidköpfe), um je nach Verschmutzungsgrad Fett, Kalk, Urinstein oder Haarballen restlos zu entfernen, ohne das Rohr zu beschädigen.</p>
+            
+            <div class="bg-white p-6 rounded-2xl border border-gray-100 mt-6 shadow-sm">
+                <h3>Anwendungsgebiete:</h3>
+                <ul class="check-list">
+                    <li>Verstopfte Küchenspüle (Fett)</li>
+                    <li>Toilette läuft nicht ab</li>
+                    <li>Badewanne / Duschabfluss</li>
+                    <li>Waschbecken verstopft</li>
+                    <li>Fallstrangreinigung</li>
+                    <li>Urinstein entfernen</li>
+                </ul>
+            </div>
+        </div>
+        <div class="service-img" data-aos="fade-left">
+            <img src="images/elektromechanische-rohrreinigung-spirale.jpg" alt="Fachmann reinigt verstopften Abfluss mit elektromechanischer Spirale in Küche und Bad">
+        </div>
+    </div>
+</section>
+
+<section id="hochdruck" class="service-section">
+    <div class="service-container">
+        <div class="service-text" data-aos="fade-left">
+            <h2>Hochdruck-Spülung (Hydrojetting)</h2>
+            <p class="text-gray-600 mb-6 text-lg">Für Grundleitungen und Kanäle im Außenbereich ist Wasser unsere stärkste Waffe. Unsere Hochdruck-Spülfahrzeuge arbeiten mit bis zu 150 Bar Druck. </p>
+            <p class="text-gray-600">Das Prinzip ist einfach aber genial: Ein spezieller Spülschlauch zieht sich durch den Rückstoß des Wassers selbstständig in das Rohr und spült beim Zurückziehen sämtlichen Schmutz (Sand, Schlamm, Fäkalien) aus der Leitung.</p>
+            
+            <div class="bg-white p-6 rounded-2xl border border-gray-100 mt-6 shadow-sm">
+                <h3>Anwendungsgebiete:</h3>
+                <ul class="check-list">
+                    <li>Hauptkanal verstopft</li>
+                    <li>Grundleitung reinigen</li>
+                    <li>Wurzeleinwuchs entfernen</li>
+                    <li>Baumaterial / Schlamm ausspülen</li>
+                    <li>Vorreinigung für Sanierung</li>
+                    <li>Regenrohre & Gullys</li>
+                </ul>
+            </div>
+        </div>
+        <div class="service-img" data-aos="fade-right">
+             <img src="images/hochdruckspuelung-kanalreinigung-aussen.jpg" alt="Hochdruckspülwagen bei der professionellen Kanalreinigung von Grundleitungen">
+        </div>
+    </div>
+</section>
+
+<section id="tv-inspektion" class="service-section">
+    <div class="service-container">
+        <div class="service-text" data-aos="fade-right">
+            <h2>TV-Kanaluntersuchung & Ortung</h2>
+            <p class="text-gray-600 mb-6 text-lg">Wissen statt Raten. Mit unseren hochauflösenden Kanalkameras (Schiebekameras oder Fahrwagen) blicken wir tief in Ihre Rohre. Wir zeichnen den Zustand digital auf und erstellen Protokolle für Versicherungen.</p>
+            <p class="text-gray-600">Zudem verfügen unsere Kameras über einen Ortungssender. So können wir genau bestimmen, wo und in welcher Tiefe ein Schaden unter der Erde liegt – das minimiert Aufgrabearbeiten enorm.</p>
+            
+            <div class="bg-white p-6 rounded-2xl border border-gray-100 mt-6 shadow-sm">
+                <h3>Vorteile & Nutzen:</h3>
+                <ul class="check-list">
+                    <li>Schadensursache finden</li>
+                    <li>Leitungsverlauf orten</li>
+                    <li>Beweissicherung für Versicherung</li>
+                    <li>Dichtheitsprüfung</li>
+                    <li>Zustandskontrolle bei Hauskauf</li>
+                    <li>Vermeidung unnötiger Aufgrabung</li>
+                </ul>
+            </div>
+        </div>
+        <div class="service-img" data-aos="fade-left">
+             <img src="images/tv-kanaluntersuchung-kamera-monitor.jpg" alt="Monitorbild einer TV-Kanaluntersuchung zur Schadensanalyse und Risserkennung">
+        </div>
+    </div>
+</section>
+
+<section id="inliner" class="service-section relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-full h-full bg-blue-50/50 -z-10"></div>
+    
+    <div class="service-container">
+        <div class="service-text" data-aos="fade-left">
+            <span class="text-blue-600 font-bold uppercase tracking-widest text-sm mb-2 block">Die Innovation</span>
+            <h2>Grabenlose Sanierung (Inlinerverfahren)</h2>
+            <p class="text-gray-600 mb-6 text-lg font-medium">Rohrbruch? Keine Panik. Wir reparieren Ihr Rohr von innen, ohne den Garten aufzugraben oder Fliesen zu zerschlagen.</p>
+            <p class="text-gray-600">Beim Inlinerverfahren (auch Kurzliner oder Schlauchliner genannt) wird ein mit Spezialharz getränkter Textilschlauch an die defekte Stelle geschoben und dort mit Luftdruck an die Rohrwand gepresst. Das Harz härtet aus und bildet ein **"Rohr im Rohr"**.</p>
+            
+            <div class="bg-white p-8 rounded-3xl border border-blue-200 mt-8 shadow-lg">
+                <h3 class="text-blue-900">Warum Inliner statt Bagger?</h3>
+                <ul class="space-y-3 mt-4">
+                    <li class="flex items-start gap-3">
+                        <span class="bg-green-100 text-green-700 rounded-full p-1 text-xs">💰</span>
+                        <span class="text-gray-700"><strong>Kosteneffizient:</strong> Bis zu 50% günstiger als offene Bauweise.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="bg-green-100 text-green-700 rounded-full p-1 text-xs">🚀</span>
+                        <span class="text-gray-700"><strong>Schnell:</strong> Die Sanierung ist meist an einem Tag erledigt.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="bg-green-100 text-green-700 rounded-full p-1 text-xs">🌳</span>
+                        <span class="text-gray-700"><strong>Sauber:</strong> Kein Lärm, kein Dreck, Garten bleibt unversehrt.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="bg-green-100 text-green-700 rounded-full p-1 text-xs">🛡️</span>
+                        <span class="text-gray-700"><strong>Haltbar:</strong> Das Material hat eine Lebensdauer von ca. 50 Jahren.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="service-img" data-aos="fade-right">
+             <img src="images/grabenlose-inlinersanierung-rohr-im-rohr.jpg" alt="Schema der grabenlosen Inliner-Sanierung Rohr-im-Rohr Verfahren ohne Aufgraben">
+        </div>
+    </div>
+</section>
+
+<section class="py-24 bg-blue-900 text-white text-center">
+    <div class="max-w-3xl mx-auto px-4">
+        <h2 class="text-3xl font-black mb-6 uppercase">Unsicher, was Sie brauchen?</h2>
+        <p class="text-xl text-blue-200 mb-10">Kein Problem. Rufen Sie uns an. Wir beraten Sie am Telefon und finden die passende Lösung für Ihr Abwasser-Problem.</p>
+        <a href="tel:+4916353723242" class="inline-block bg-green-500 text-white px-12 py-5 rounded-full font-black shadow-2xl hover:bg-green-600 transition transform hover:scale-105 uppercase tracking-widest">📞 Kostenlose Beratung</a>
+    </div>
+</section>
+
+<footer class="bg-slate-900 text-white pt-24 pb-40 px-6 text-center">
+    <div class="max-w-6xl mx-auto">
+        <p class="font-black text-2xl text-blue-400 mb-6 uppercase tracking-widest">Kanalmaus24</p>
+        <div class="text-[11px] border-t border-slate-800 pt-10 flex flex-col md:flex-row justify-center gap-10 text-gray-500 uppercase font-black tracking-widest">
+            <a href="index.html" class="hover:text-blue-400 transition">Startseite</a>
+            <a href="impressum.html" class="hover:text-blue-400 transition">Impressum</a>
+            <a href="datenschutz.html" class="hover:text-blue-400 transition">Datenschutz</a>
+            <a href="kontakt.html" class="hover:text-blue-400 transition">Kontakt</a>
+        </div>
+    </div>
+</footer>
+
+<div id="button-container">
+    <a href="tel:+4916353723242" class="call-btn">📞 JETZT ANRUFEN</a>
+    <a href="https://wa.me/4916353723242" class="whatsapp-btn">💬 WHATSAPP</a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+    AOS.init({ duration: 800, once: true });
+
+    function updateBanner() {
+        const target = new Date(); target.setHours(18,0,0,0);
+        const diff = target - new Date();
+        if (diff > 0) {
+            const h = Math.floor(diff/3600000);
+            const m = Math.floor((diff%3600000)/60000);
+            document.getElementById('banner').textContent = `Gratis Anfahrt noch für: ${h}h ${m}m`;
+        } else {
+            document.getElementById('banner').textContent = "24h Express-Notdienst – Wir sind für Sie da!";
+        }
+    }
+    setInterval(updateBanner, 60000); updateBanner();
+</script>
+</body>
+</html>
